@@ -1,0 +1,73 @@
+### Sistema-RH - .gitignore
+# Compiled class files
+*.class
+
+# Logs
+*.log
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# Maven
+/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# Gradle
+.gradle/
+/build/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.env
+
+# Temporary / swap
+*~
+*.swp
+*.swo
+*.tmp
+
+# JVM crash logs
+hs_err_pid*
+
+# Build / coverage
+coverage/
+test-classes/
+
+# Misc
+*.class
+*.log
+
+# JARs in lib (if local libs are not meant to be versioned)
+lib/*.jar
